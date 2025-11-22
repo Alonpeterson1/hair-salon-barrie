@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aura Hair Studio - Premium women's hair salon in Innisfil offering haircuts, styling, and transformations">
+    <title>Aura Hair Studio | Women's Hair Salon in Innisfil</title>
+    <style>
+        :root {
+            --primary: #000000;  /* Black */
+            --secondary: #573129; /* Gold */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--secondary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://aurahairstudio.ca/wp-content/uploads/2025/04/women-hair-cut-salon.webp');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--text-dark);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #b89a6a;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(203,175,127,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--primary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Aura <span>Hair Studio</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Transformation Through Hair</h2>
+            <p>Experience precision haircuts and personalized styling at our Innisfil hair salon</p>
+            <a href="tel:+17054567890" class="btn">Book an Appointment</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Discover the Best Hair Salon Barrie for Your Hair Care Needs</h1>
+
+<p>
+If you are searching for a professional and reliable <a href="https://aurahairstudio.ca/" title="hair salon barrie">hair salon Barrie</a>, Aura Hair Studio is the perfect destination for top-quality hair services. Known for its welcoming atmosphere and experienced stylists, the salon offers a wide range of services including haircuts, coloring, styling, and specialized treatments. Choosing the right hair salon ensures that your hair receives expert care, personalized attention, and high-quality products, resulting in healthy, stylish, and vibrant hair that suits your lifestyle and personal taste.
+</p>
+        <img src="https://aurahairstudio.ca/wp-content/uploads/2025/08/right-extensions-for-your-lifestyle.webp" alt="Hair salon services" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+            </div>
+<h2>Why Choosing a Professional Hair Salon Matters</h2>
+<p>
+A professional hair salon provides more than just haircuts—it delivers expertise, precision, and personalized solutions for each client. Stylists at Aura Hair Studio are highly trained and experienced, capable of handling different hair types and textures while creating styles that complement your facial features and lifestyle. Professional care not only enhances the appearance of your hair but also ensures its health and longevity, preventing damage caused by inexperienced handling or low-quality products.
+</p>
+
+<h2>Comprehensive Services Offered at Hair Salon Barrie</h2>
+<p>
+A reputable hair salon offers a wide variety of services to meet the diverse needs of its clients. At Aura Hair Studio, services include:
+</p>
+
+<ul>
+  <li><strong>Haircuts and Styling:</strong> Customized cuts and styles designed to flatter your face shape and hair texture.</li>
+  <li><strong>Hair Coloring:</strong> Highlights, balayage, full-color treatments, and creative color options to enhance your look.</li>
+  <li><strong>Hair Treatments:</strong> Deep conditioning, keratin smoothing, and scalp treatments to maintain healthy, manageable hair.</li>
+  <li><strong>Hair Extensions:</strong> Professional application of extensions to add length, volume, or texture.</li>
+  <li><strong>Special Occasion Styling:</strong> Elegant updos, blowouts, and styling for weddings, parties, and events.</li>
+</ul>
+
+<p>
+Aura Hair Studio ensures each service is customized to the client’s preferences, delivering professional results every time.
+</p>
+
+<h2>Expert Stylists and Personalized Consultations</h2>
+<p>
+One of the key advantages of a professional hair salon is access to expert stylists who provide personalized consultations. At Aura Hair Studio, stylists evaluate your hair type, condition, and desired style, offering professional recommendations and tailored solutions. This approach ensures that every haircut, color, or treatment enhances your natural beauty while promoting hair health.
+</p>
+
+<h2>Use of High-Quality Products and Tools</h2>
+<p>
+Professional hair salons use top-quality products and tools to achieve long-lasting, healthy results. Aura Hair Studio uses premium shampoos, conditioners, styling products, and coloring treatments that nourish the hair while providing excellent performance. Utilizing professional-grade tools and products allows stylists to deliver precise cuts, vibrant color, and polished finishes, ensuring client satisfaction and hair that looks beautiful between visits.
+</p>
+
+<h2>Maintaining Healthy Hair Between Visits</h2>
+<p>
+Maintaining healthy hair requires proper care and attention. Women visiting Aura Hair Studio receive guidance on how to care for their hair at home, including washing routines, recommended products, and protective measures to prevent damage. Following these instructions ensures that hair remains strong, shiny, and manageable until the next salon appointment.
+</p>
+
+<h2>Special Occasion and Event Hair Services</h2>
+<p>
+Many clients visit hair salons for professional styling for weddings, parties, or corporate events. Aura Hair Studio offers specialized services for special occasions, including elegant updos, smooth blowouts, and customized hairstyles that are long-lasting and polished. Clients leave the salon feeling confident and stylish for every event.
+</p>
+
+<h2>Creating a Relaxing Salon Experience</h2>
+<p>
+A professional hair salon is not only about quality services but also about providing a comfortable and relaxing experience. Aura Hair Studio prioritizes creating a welcoming environment where clients feel at ease and receive personalized attention. The combination of skilled stylists, a friendly atmosphere, and professional care makes every visit enjoyable and satisfying.
+</p>
+
+<h2>Why Choose a Local Hair Salon Barrie</h2>
+<p>
+Selecting a local hair salon provides convenience, accessibility, and a consistent experience. Local stylists understand the community, client preferences, and regional trends, offering services that are tailored to meet specific needs. Aura Hair Studio in Barrie has built a strong reputation for professional expertise, personalized care, and exceptional results, making it a trusted choice for residents seeking quality hair services.
+</p>
+
+<h2>Conclusion</h2>
+<p>
+Finding the right hair salon Barrie is essential for achieving healthy, beautiful, and stylish hair. Aura Hair Studio combines professional expertise, high-quality products, personalized consultations, and a relaxing environment to deliver outstanding services for every client. By choosing a trusted salon, clients can enjoy professional care, long-lasting results, and an exceptional salon experience that enhances both confidence and personal style.
+</p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-cut"></i>
+                <h3>Women's Hair Salon</h3>
+                <p>Premium salon services tailored specifically for women's hair needs.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Women's Hair Salon Near Me</h3>
+                <p>Conveniently located in Innisfil serving the surrounding communities.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-scissors"></i>
+                <h3>Haircuts for Women</h3>
+                <p>Custom haircuts designed to enhance your features and lifestyle.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Hair Coloring</h3>
+                <p>Expert color services including highlights, balayage, and full color.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-fire"></i>
+                <h3>Hair Treatments</h3>
+                <p>Restorative treatments for damaged or dry hair.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-magic"></i>
+                <h3>Styling & Blowouts</h3>
+                <p>Special occasion styling and everyday blowout services.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">Ready for your hair transformation? Contact us to book your appointment.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> +1 (705) 456-7890</p>
+                <p><strong>Email:</strong> info@aurahairstudio.ca</p>
+                <p><strong>Address:</strong> 123 Beauty Ave, Innisfil, ON L9S 1T1, Canada</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+17054567890" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2856.697869212138!2d-79.72060119999999!3d44.275034999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882abf0b956fea15%3A0xe2882aaeb454d813!2sAura%20Hair%20Studio!5e0!3m2!1sen!2s!4v1747429370160!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Aura</h3>
+                    <p>Premium women's hair salon specializing in transformations through precision haircuts and personalized styling.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <p>Women's Haircuts</p>
+                    <p>Hair Coloring</p>
+                    <p>Hair Treatments</p>
+                    <p>Special Occasion Styling</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>+1 (705) 456-7890</p>
+                    <p>info@aurahairstudio.ca</p>
+                    <p>123 Beauty Ave</p>
+                    <p>Innisfil, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Aura Hair Studio. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
